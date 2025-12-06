@@ -1,0 +1,20 @@
+p{
+    color: blue;
+}
+.highlight{
+    color: magenta;
+    background-color: black;
+}
+#special{
+    color: brown;
+}
+ul>li{
+    color: darkgreen;
+}
+
+li+li{
+    border-top: 1px solid black;
+}
+.n~p{
+    color: red;
+}
